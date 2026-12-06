@@ -263,3 +263,13 @@ footer {
     padding: 35px 18px;
   }
 }
+
+.scrapbook-gif {
+  display: block;
+  width: 100%;
+  max-width: 230px;
+  max-height: 190px;
+  object-fit: contain;
+  margin: 18px auto 5px;
+  border-radius: 8px;
+}
