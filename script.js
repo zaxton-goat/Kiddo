@@ -24,3 +24,4 @@ document.addEventListener("DOMContentLoaded", () => {
       surpriseButton.textContent = "A little message for you ♡";
     });
   }
+});
