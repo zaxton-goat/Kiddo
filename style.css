@@ -284,3 +284,35 @@ footer {
   box-shadow: 2px 4px 10px rgba(80, 50, 70, 0.16);
   transform: rotate(-2deg);
 }
+.secret-surprise {
+  text-align: center;
+  margin: 45px auto;
+  padding: 25px;
+}
+
+#surpriseButton {
+  background: #d9b5d9;
+  color: #fff;
+  border: 2px dashed #fff;
+  border-radius: 25px;
+  padding: 13px 25px;
+  font-family: inherit;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 2px 4px 8px rgba(80, 50, 70, 0.15);
+}
+
+#surpriseButton:hover {
+  transform: rotate(-2deg) scale(1.05);
+}
+
+#surpriseMessage {
+  max-width: 450px;
+  margin: 22px auto;
+  padding: 20px;
+  background: #fff8ed;
+  border: 1px dashed #d9b5d9;
+  border-radius: 10px;
+  font-size: 18px;
+  line-height: 1.7;
+}
