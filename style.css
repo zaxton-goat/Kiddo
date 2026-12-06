@@ -273,3 +273,14 @@ footer {
   margin: 18px auto 5px;
   border-radius: 8px;
 }
+.scrapbook-photo {
+  display: block;
+  width: 85%;
+  max-width: 260px;
+  margin: 18px auto 10px;
+  padding: 9px 9px 28px;
+  background: #fffdf8;
+  border: 1px solid #eadfe8;
+  box-shadow: 2px 4px 10px rgba(80, 50, 70, 0.16);
+  transform: rotate(-2deg);
+}
