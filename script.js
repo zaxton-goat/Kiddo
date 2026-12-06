@@ -15,4 +15,12 @@ document.addEventListener("DOMContentLoaded", () => {
       }, 700);
     });
   }
-});
+  const surpriseButton = document.getElementById("surpriseButton");
+  const surpriseMessage = document.getElementById("surpriseMessage");
+
+  if (surpriseButton && surpriseMessage) {
+    surpriseButton.addEventListener("click", () => {
+      surpriseMessage.hidden = false;
+      surpriseButton.textContent = "A little message for you ♡";
+    });
+  }
