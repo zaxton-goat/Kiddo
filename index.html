@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Little Study Corner</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: #f5f1e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.card {
+  max-width: 650px;
+  width: 100%;
+  padding: 45px 25px;
+  background: #1d2a3d;
+  border: 1px solid #394b62;
+  border-radius: 22px;
+  box-shadow: 0 15px 50px #0005;
+}
+
+.flags { font-size: 35px; }
+
+h1 {
+  color: #f2c77b;
+  font-size: 34px;
+}
+
+p {
+  line-height: 1.8;
+  color: #d4dce8;
+}
+
+button {
+  padding: 14px 25px;
+  border: none;
+  border-radius: 10px;
+  background: #edbd70;
+  color: #172033;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+#surprise {
+  display: none;
+  margin-top: 25px;
+  padding: 20px;
+  background: #293b50;
+  border-radius: 12px;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 13px;
+  color: #aebdce;
+}
+</style>
+</head>
+
+<body>
+<div class="card">
+
+  <div class="flags">🇮🇳 × 🇪🇬</div>
+
+  <h1>Our Little Study Corner</h1>
+
+  <p>
+    Different countries, different time zones,
+    but one common goal: learning and growing.
+  </p>
+
+  <h2>Two Countries, One Study Journey</h2>
+
+  <p>
+    From India to Egypt, our little Discord study room
+    connects two students working towards their dreams.
+  </p>
+
+  <button onclick="reveal()">Open Your Surprise ✨</button>
+
+  <div id="surprise">
+    <h2>A Little Message</h2>
+    <p>
+      Keep studying, keep believing in yourself
+      and never give up on your goals.
+      Thanks for being a wonderful study partner!
+    </p>
+    <p>All the best for your journey! 📚</p>
+  </div>
+
+  <footer>
+    Made with care in India 🇮🇳
+    <br>
+    Keep learning. Keep growing.
+  </footer>
+
+</div>
+
+<script>
+function reveal() {
+  document.getElementById("surprise").style.display = "block";
+}
+</script>
+
+</body>
+</html>
